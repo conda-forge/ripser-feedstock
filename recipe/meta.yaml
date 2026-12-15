@@ -1,6 +1,6 @@
 {% set name = "ripser" %}
-{% set version = "0.6.15" %}
-{% set sha256 = "bc0e340f778df0fc6a6e85ac081d2073db1af109a729bc81821af7214da15af4" %}
+{% set version = "0.7.0" %}
+{% set sha256 = "6152b68a390a27dfdf0fa3f02523932a2319ccc0907d11be6289a0057eea8e49" %}
 
 package:
   name: {{ name|lower }}
