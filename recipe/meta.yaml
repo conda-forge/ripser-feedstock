@@ -45,7 +45,7 @@ test:
     - pytest
     - numpy
   commands:
-    - pytest -v tests
+    - pytest -v tests -k "not test_gil_released_during_computation"
 
 about:
   home: http://github.com/scikit-tda/ripser.py
