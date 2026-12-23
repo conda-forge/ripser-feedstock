@@ -1,3 +1,5 @@
+bot:
+  automerge: true
 conda_build:
   pkg_format: '2'
 conda_forge_output_validation: true
@@ -5,8 +7,7 @@ github:
   branch_name: main
   tooling_branch_name: main
 provider:
-  win: azure
+  linux_aarch64: default
   osx_arm64: default
+  win: azure
 test: native_and_emulated
-bot:
-  automerge: true
